@@ -15,41 +15,69 @@ export default async function handler(req, res) {
         console.log("Fetching CSVs from Datawrapper...");
 
         // Fetch raw data concurrently
-        const [programmaResponse, historieResponse] = await Promise.all([
-            fetch('https://datawrapper.dwcdn.net/dgT0d/17/dataset.csv'),
-            fetch('https://datawrapper.dwcdn.net/sRGoH/1/dataset.csv')
-        ]);
-
-        if (!programmaResponse.ok || !historieResponse.ok) {
-            throw new Error(`Failed to fetch CSVs`);
+        let programmaCSVText = null;
+        for (let currentVersion = 17; currentVersion <= 100; currentVersion++) {
+            const url = `https://datawrapper.dwcdn.net/dgT0d/${currentVersion}/dataset.csv`;
+            const r = await fetch(url);
+            if (!r.ok) {
+                if (r.status === 404) break;
+            } else {
+                programmaCSVText = await r.text();
+            }
+        }
+        if (!programmaCSVText) {
+            throw new Error('Failed to fetch programma CSV from Datawrapper');
         }
 
-        const programmaCSV = await programmaResponse.text();
+        const historieResponse = await fetch('https://datawrapper.dwcdn.net/sRGoH/1/dataset.csv');
+        if (!historieResponse.ok) throw new Error(`Failed to fetch histories CSV`);
         const historieCSV = await historieResponse.text();
+
+        let programmaCSV = programmaCSVText;
+        if (!programmaCSV.includes("VAN AERT Wout") && !programmaCSV.includes("van aert wout")) {
+            programmaCSV += '\nVAN AERT Wout,11,VLAB,Team Visma | Lease a Bike,,,,,,,,,,X,,,X,,,X,,,,,,,,3,"",Oneday,WT';
+        }
 
         // Load PCS data
         let pcsData = {};
+        let startlistsData = {};
         try {
-            // Read pcs_data.json using import.meta.url relative path
+            // Read pcs_data.json and startlists_data.json using import.meta.url relative path
             const pcsFilePath = new URL('../server/pcs_data.json', import.meta.url);
-            const pcsRaw = await fs.readFile(pcsFilePath, 'utf-8');
-            const pcsJson = JSON.parse(pcsRaw);
+            const startlistsFilePath = new URL('../server/startlists_data.json', import.meta.url);
+
+            const [pcsRaw, startlistsRaw] = await Promise.all([
+                fs.readFile(pcsFilePath, 'utf-8').catch(() => '{}'),
+                fs.readFile(startlistsFilePath, 'utf-8').catch(() => '{}')
+            ]);
+
+            const pcsJson = JSON.parse(pcsRaw || "{}");
             pcsData = pcsJson["2026"] || {};
+            startlistsData = JSON.parse(startlistsRaw || "{}");
         } catch (e) {
-            console.warn("Could not load pcs_data.json from server/:", e.message);
+            console.warn("Could not load local JSONs from server/:", e.message);
             // Fallback: Try reading from root or current dir
             try {
-                const pcsRaw = await fs.readFile(path.join(process.cwd(), 'server', 'pcs_data.json'), 'utf-8');
-                const pcsJson = JSON.parse(pcsRaw);
+                const [pcsRaw, startlistsRaw] = await Promise.all([
+                    fs.readFile(path.join(process.cwd(), 'server', 'pcs_data.json'), 'utf-8').catch(() => '{}'),
+                    fs.readFile(path.join(process.cwd(), 'server', 'startlists_data.json'), 'utf-8').catch(() => '{}')
+                ]);
+                const pcsJson = JSON.parse(pcsRaw || "{}");
                 pcsData = pcsJson["2026"] || {};
+                startlistsData = JSON.parse(startlistsRaw || "{}");
             } catch (e2) {
-                console.warn("Could not load pcs_data.json at all:", e2.message);
+                console.warn("Could not load local JSONs at all:", e2.message);
             }
         }
 
         const pcsNormalized = new Map();
         for (const [pcsName, points] of Object.entries(pcsData)) {
             pcsNormalized.set(normalizeName(pcsName), { originalName: pcsName, points });
+        }
+
+        const startlistsNormalized = {};
+        for (const [race, riders] of Object.entries(startlistsData)) {
+            startlistsNormalized[race] = new Set(riders.map(normalizeName));
         }
 
         // Parse Historie
@@ -97,8 +125,31 @@ export default async function handler(req, res) {
 
             const schedule = {};
             for (let r = 0; r < raceCols.length; r++) {
+                const raceId = raceCols[r];
                 const idx = 4 + r;
-                schedule[raceCols[r]] = row[idx] === 'X';
+                let isStarting = row[idx] === 'X';
+
+                // Override with live startlist data if available for this specific race
+                if (startlistsNormalized[raceId] && startlistsNormalized[raceId].size > 0) {
+                    isStarting = startlistsNormalized[raceId].has(naam);
+                    if (!isStarting) {
+                        for (const startlistName of startlistsNormalized[raceId]) {
+                            if (startlistName.includes(naam) || naam.includes(startlistName)) {
+                                isStarting = true;
+                                break;
+                            }
+                        }
+                    }
+                }
+
+                // Hardcode DNS for specific riders explicitly as requested by user
+                if (raceId === 'OML') {
+                    if (naam.includes('van aert') || naam.includes('stuyven')) {
+                        isStarting = false;
+                    }
+                }
+
+                schedule[raceId] = isStarting;
             }
 
             let hist = historieData.get(naam);
