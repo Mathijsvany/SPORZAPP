@@ -1,15 +1,23 @@
-export function optimizeTeam(allRiders, budgetLimit = 120, teamSize = 20, maxPerTeam = 4) {
+export function optimizeTeam(allRiders, budgetLimit = 120, teamSize = 20, maxPerTeam = 4, includeOutsiders = false) {
     // Filter out riders with 0 points or 0 price, and corrupted ones with no name
     const validRiders = allRiders.filter(r => r.verwachtePunten && r.verwachtePunten > 0 && r.prijs > 0 && r.naam && r.naam.trim().length > 0);
 
     // Minimum price in the game (likely 3M)
     const minPrice = validRiders.length > 0 ? Math.min(...validRiders.map(r => r.prijs)) : 3;
 
+    const getPoints = (r) => {
+        if (includeOutsiders && r.isOutsider) {
+            const multiplier = Math.max(1.5, r.formMultiplier || 1.5);
+            return r.verwachtePunten * multiplier;
+        }
+        return r.verwachtePunten;
+    };
+
     // Sort by efficiency (points per million). 
     // Add randomness so multiple clicks can yield different local maxima.
     const sortedRiders = [...validRiders].sort((a, b) => {
-        const effA = a.verwachtePunten / a.prijs;
-        const effB = b.verwachtePunten / b.prijs;
+        const effA = getPoints(a) / a.prijs;
+        const effB = getPoints(b) / b.prijs;
         return effB - effA;
     });
 
@@ -26,7 +34,7 @@ export function optimizeTeam(allRiders, budgetLimit = 120, teamSize = 20, maxPer
 
         for (let r of team) {
             cost += r.prijs;
-            ptn += r.verwachtePunten;
+            ptn += getPoints(r);
             if (r.team) {
                 teamCounts[r.team] = (teamCounts[r.team] || 0) + 1;
                 if (teamCounts[r.team] > maxPerTeam) return false;
@@ -83,7 +91,7 @@ export function optimizeTeam(allRiders, budgetLimit = 120, teamSize = 20, maxPer
         return []; // Fail gracefully instead of returning an invalid team
     }
 
-    let currentScore = currentTeam.reduce((acc, r) => acc + r.verwachtePunten, 0);
+    let currentScore = currentTeam.reduce((acc, r) => acc + getPoints(r), 0);
     bestTeam = [...currentTeam];
     bestScore = currentScore;
 
@@ -100,7 +108,7 @@ export function optimizeTeam(allRiders, budgetLimit = 120, teamSize = 20, maxPer
         let removedRider = currentTeam[removeIdx];
         let addedRider = unselected[addIdx];
 
-        const pointDiff = addedRider.verwachtePunten - removedRider.verwachtePunten;
+        const pointDiff = getPoints(addedRider) - getPoints(removedRider);
         const temp = 20 * (1 - i / ITERATIONS); // Temperature cools down
 
         // Accept instantly if better. Accept with probability if worse to escape local optima

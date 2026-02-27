@@ -55,11 +55,11 @@ function App() {
         return candidates.sort((a, b) => a.verwachtePunten - b.verwachtePunten)[0];
     };
 
-    const handleAutoFillTeam = () => {
+    const handleAutoFillTeam = (includeOutsiders = false) => {
         setIsOptimizing(true);
         // Add minimal delay so UI can render the optimizing state
         setTimeout(() => {
-            const bestTeam = optimizeTeam(riders, 120, 20, 4);
+            const bestTeam = optimizeTeam(riders, 120, 20, 4, includeOutsiders);
             if (bestTeam && bestTeam.length === 20) {
                 setTeam(bestTeam);
             } else {
@@ -368,14 +368,22 @@ function App() {
 
                         {sidebarTab === 'team' && (
                             <>
-                                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem' }}>
+                                <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '1rem' }}>
                                     <button
                                         className="btn btn-outline"
-                                        onClick={handleAutoFillTeam}
+                                        onClick={() => handleAutoFillTeam(false)}
                                         disabled={isOptimizing || riders.length === 0}
-                                        style={{ padding: '0.4rem 0.8rem', fontSize: '0.85rem', width: '100%' }}
+                                        style={{ padding: '0.4rem 0.8rem', fontSize: '0.85rem', flex: 1 }}
                                     >
                                         {isOptimizing ? '⏳ Bezig...' : '✨ Auto-Fill Team'}
+                                    </button>
+                                    <button
+                                        className="btn btn-outline"
+                                        onClick={() => handleAutoFillTeam(true)}
+                                        disabled={isOptimizing || riders.length === 0}
+                                        style={{ padding: '0.4rem 0.8rem', fontSize: '0.85rem', flex: 1, borderColor: '#ffd700', color: '#ffd700' }}
+                                    >
+                                        {isOptimizing ? '⏳ Bezig...' : '💡 + Outsiders'}
                                     </button>
                                 </div>
 
