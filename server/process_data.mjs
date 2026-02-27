@@ -48,6 +48,29 @@ async function processData() {
         });
     }
 
+    // Load startlists data
+    let startlistsData = {};
+    try {
+        const startlistsRaw = await fs.readFile('startlists_data.json', 'utf-8');
+        startlistsData = JSON.parse(startlistsRaw);
+        console.log(`Loaded PCS startlist data for ${Object.keys(startlistsData).length} races.`);
+    } catch (e) {
+        console.warn("Warning: Could not load startlists_data.json, live startlist overrides disabled.", e.message);
+    }
+
+    // Normalize startlist names for easy lookup
+    const startlistsNormalized = {};
+    for (const [race, riders] of Object.entries(startlistsData)) {
+        startlistsNormalized[race] = new Set(riders.map(normalizeName));
+    }
+
+    // Workaround: Wout van Aert is missing completely from the source CSV. 
+    // We add him manually so he is available in the game matching the user's price.
+    if (!programmaCSV.includes("VAN AERT Wout") && !programmaCSV.includes("van aert wout")) {
+        // Adds Van Aert with estimated classic program (E3, RVV, PR) -> total 3 races
+        programmaCSV += '\nVAN AERT Wout,11,VLAB,Team Visma | Lease a Bike,,,,,,,,,,X,,,X,,,X,,,,,,,,3,"",Oneday,WT';
+    }
+
     // Parse Programma
     const progLines = programmaCSV.split('\n').filter(line => line.trim().length > 0);
     const progHeaders = progLines[0].split(',');
@@ -96,8 +119,28 @@ async function processData() {
 
         const schedule = {};
         for (let r = 0; r < raceCols.length; r++) {
+            const raceId = raceCols[r];
             const idx = 4 + r; // OML starts at index 4
-            schedule[raceCols[r]] = row[idx] === 'X';
+            let isStarting = row[idx] === 'X';
+
+            // Override with live startlist data if available for this specific race
+            if (startlistsNormalized[raceId]) {
+                // Check if the set has any size to avoid overriding EVERYTHING to false if scraping failed
+                if (startlistsNormalized[raceId].size > 0) {
+                    isStarting = startlistsNormalized[raceId].has(naam);
+
+                    // Fallback for partial name matching issues
+                    if (!isStarting) {
+                        for (const startlistName of startlistsNormalized[raceId]) {
+                            if (startlistName.includes(naam) || naam.includes(startlistName)) {
+                                isStarting = true;
+                                break;
+                            }
+                        }
+                    }
+                }
+            }
+            schedule[raceId] = isStarting;
         }
 
         let hist = historieData.get(naam);

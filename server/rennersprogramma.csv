@@ -4,7 +4,7 @@ VERMEERSCH Florian,5,UAE,UAE Team Emirates - XRG,X,X,,X,,,X,X,X,X,X,X,,X,,,,,,0,
 DE BONDT Dries,4,JAY,Team Jayco AlUla,X,X,,,X,X,,,X,X,X,X,,X,X,,,,,0,"0,0",10,"OML, KBK, NOK, BKC, E3, IFF, DDV, RVV, PR, RVL",Oneday,WT
 KRIJNSEN Jelte,3,JAY,Team Jayco AlUla,X,X,,,X,X,,X,X,X,X,X,,X,,,,,,0,"0,0",10,"OML, KBK, NOK, BKC, RVB, E3, IFF, DDV, RVV, PR",GC,PT
 PHILIPSEN Jasper,9,ALP,Alpecin-Premier Tech,X,X,,,X,,X,X,,X,X,,X,X,,,,,,0,"0,0",9,"OML, KBK, NOK, MSR, RVB, IFF, DDV, SP, PR",Sprint,WT
-POWLESS Neilson,6,EFE,EF Education - EasyPost,,,,X,,,X,,X,,X,X,,X,,,X,X,X,0,"0,0",9,"STR, MSR, E3, DDV, RVV, PR, AGR, WA P, LBL",Oneday,WT
+POWLESS Neilson,6,EFE,EF Education - EasyPost,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,WT
 MOHORIČ Matej,5,BAH,Bahrain - Victorious,X,X,,X,,,X,,X,X,X,X,,X,,,,,,0,"0,0",9,"OML, KBK, STR, MSR, E3, IFF, DDV, RVV, PR",Oneday,PT
 GRÉGOIRE Romain,5,FDJ,Groupama - FDJ United,,,,X,,,X,,X,,X,X,,,,X,X,X,X,0,"0,0",9,"STR, MSR, E3, DDV, RVV, BR P, AGR, WA P, LBL",Hills,WT
 LAPORTE Christophe,5,VLAB,Team Visma | Lease a Bike,X,X,X,,,,X,,X,X,X,X,,X,,,,,,0,"0,0",9,"OML, KBK, SAM, MSR, E3, IFF, DDV, RVV, PR",Oneday,PT
@@ -23,22 +23,22 @@ KIELICH Timo,3,VLAB,Team Visma | Lease a Bike,X,X,,X,,,X,,X,X,,X,,X,,,,,,0,"0,0"
 PIDCOCK Thomas,8,Q36.5,Pinarello Q36.5 Pro Cycling Team,X,,,X,,,X,,,,,,,,,X,X,X,X,0,"0,0",7,"OML, STR, MSR, BR P, AGR, WA P, LBL",Oneday,WT
 VACEK Mathias,6,LIDL,Lidl - Trek,X,,,,,,X,,X,X,X,X,,X,,,,,,0,"0,0",7,"OML, MSR, E3, IFF, DDV, RVV, PR",TT,WT
 DE LIE Arnaud,6,LOT,Lotto Intermarché,X,X,,,,,,X,,X,X,X,,X,,,,,,0,"0,0",7,"OML, KBK, RVB, IFF, DDV, RVV, PR",Oneday,PT
-STUYVEN Jasper,6,SQS,Soudal - Quick Step,X,X,,,,,X,,X,X,,X,,X,,,,,,0,"0,0",7,"OML, KBK, MSR, E3, IFF, RVV, PR",Oneday,WT
+STUYVEN Jasper,6,SQS,Soudal - Quick Step,,,,,,,X,,X,X,,X,,X,,,,,,0,"0,0",5,"MSR, E3, IFF, RVV, PR",Oneday,WT
 BRENNAN Matthew,6,VLAB,Team Visma | Lease a Bike,X,X,,,,,X,,,X,X,X,,X,,,,,,0,"0,0",7,"OML, KBK, MSR, IFF, DDV, RVV, PR",Sprint,WT
 MEEUS Jordi,5,RBBH,Red Bull - BORA - hansgrohe,X,X,X,,X,,,,,X,,,X,X,,,,,,0,"0,0",7,"OML, KBK, SAM, NOK, IFF, SP, PR",Oneday,PT
 WÆRENSKJOLD Søren,5,UNOX,Uno-X Mobility,X,,,,,,X,X,,X,X,X,,X,,,,,,0,"0,0",7,"OML, MSR, RVB, IFF, DDV, RVV, PR",TT,PT
-MARIT Arne,4,RBBH,Red Bull - BORA - hansgrohe,,X,X,,X,,,,X,X,X,,X,,,,,,,0,"0,0",7,"KBK, SAM, NOK, E3, IFF, DDV, SP",Oneday,WT
+MARIT Arne,4,RBBH,Red Bull - BORA - hansgrohe,X,X,X,,X,,,,X,X,X,,X,,,,,,,0,"0,0",8,"OML, KBK, SAM, NOK, E3, IFF, DDV, SP",Oneday,WT
 PLUIMERS Rick,4,TUD,Tudor Pro Cycling Team,X,X,,,,,X,,X,,X,X,,,,,X,,,0,"0,0",7,"OML, KBK, MSR, E3, DDV, RVV, AGR",Oneday,PT
-KUBIŠ Lukáš,4,UNI,Unibet Rose Rockets,X,X,,,,X,,,,X,X,X,,X,,,,,,0,"0,0",7,"OML, KBK, BKC, IFF, DDV, RVV, PR",Oneday,PT
+KUBIŠ Lukáš,4,UNI,Unibet Rose Rockets,X,,,,,X,,,,X,X,X,,X,,,,,,0,"0,0",6,"OML, BKC, IFF, DDV, RVV, PR",Oneday,PT
 BALLERINI Davide,4,AST,XDS Astana Team,X,X,,,,,X,X,,X,,X,,X,,,,,,0,"0,0",7,"OML, KBK, MSR, RVB, IFF, RVV, PR",Oneday,WT
 SÉNÉCHAL Florian,3,ALP,Alpecin-Premier Tech,X,X,,,X,,,X,,X,,X,,X,,,,,,0,"0,0",7,"OML, KBK, NOK, RVB, IFF, RVV, PR",Oneday,WT
 PAGE Hugo,3,COF,Cofidis,X,X,X,,X,X,,,,X,X,,,,,,,,,0,"0,0",7,"OML, KBK, SAM, NOK, BKC, IFF, DDV",Oneday,PT
 NAESEN Oliver,3,DEC,Decathlon CMA CGM Team,X,X,,,,,,,X,X,X,X,,X,,,,,,0,"0,0",7,"OML, KBK, E3, IFF, DDV, RVV, PR",Oneday,PT
-ARTZ Huub,3,LOT,Lotto Intermarché,X,,X,,,,X,,,X,X,X,,X,,,,,,0,"0,0",7,"OML, SAM, MSR, IFF, DDV, RVV, PR",TT,PT
+ARTZ Huub,3,LOT,Lotto Intermarché,,,X,,,,X,,,X,X,X,,X,,,,,,0,"0,0",6,"SAM, MSR, IFF, DDV, RVV, PR",TT,PT
 ADRIÀ Roger,3,MOV,Movistar Team,X,X,,X,,,,,,X,,,,,,,X,X,X,0,"0,0",7,"OML, KBK, STR, IFF, AGR, WA P, LBL",Oneday,PT
 CRABBE Tom,3,FLB,Team Flanders - Baloise,,X,,,X,X,,X,,X,X,,X,,,,,,,0,"0,0",7,"KBK, NOK, BKC, RVB, IFF, DDV, SP",Sprint,WT
 LIVYNS Arjen,3,AST,XDS Astana Team,X,X,,X,X,,,,X,X,X,,,,,,,,,0,"0,0",7,"OML, KBK, STR, NOK, E3, IFF, DDV",Oneday,WT
-VAN AERT Wout,11,VLAB,Team Visma | Lease a Bike,X,,X,X,,,X,,,,,X,,X,,,,,,0,"0,0",6,"OML, SAM, STR, MSR, RVV, PR",Oneday,WT
+VAN AERT Wout,11,VLAB,Team Visma | Lease a Bike,,,X,X,,,X,,,,,X,,X,,,,,,0,"0,0",5,"SAM, STR, MSR, RVV, PR",Oneday,WT
 PEDERSEN Mads,10,LIDL,Lidl - Trek,,,,,,,X,,X,X,X,X,,X,,,,,,0,"0,0",6,"MSR, E3, IFF, DDV, RVV, PR",Oneday,WT
 GROVES Kaden,6,ALP,Alpecin-Premier Tech,X,,X,,,,X,,,,X,X,,X,,,,,,0,"0,0",6,"OML, SAM, MSR, DDV, RVV, PR",Hills,PT
 MATTHEWS Michael,6,JAY,Team Jayco AlUla,,,,,,,X,,X,X,,X,,,,,X,,X,0,"0,0",6,"MSR, E3, IFF, RVV, AGR, LBL",Oneday,PT
@@ -50,7 +50,7 @@ ASKEY Lewis,4,NSN,NSN Cycling Team,X,X,,,,,,,,X,X,X,,X,,,,,,0,"0,0",6,"OML, KBK,
 HERMANS Quinten,4,Q36.5,Pinarello Q36.5 Pro Cycling Team,,,,X,,,X,,,,,,,,,X,X,X,X,0,"0,0",6,"STR, MSR, BR P, AGR, WA P, LBL",Hills,PT
 VAN BAARLE Dylan,4,SQS,Soudal - Quick Step,X,X,,,,,,,X,,X,X,,X,,,,,,0,"0,0",6,"OML, KBK, E3, DDV, RVV, PR",Oneday,CT
 ZINGLE Axel,4,VLAB,Team Visma | Lease a Bike,X,X,,,,,,,X,,X,X,,,,,X,,,0,"0,0",6,"OML, KBK, E3, DDV, RVV, AGR",Oneday,WT
-RENARD Alexis,3,COF,Cofidis,X,,X,,X,,,X,,X,X,,,,,,,,,0,"0,0",6,"OML, SAM, NOK, RVB, IFF, DDV",Oneday,WT
+RENARD Alexis,3,COF,Cofidis,X,X,X,,X,,,X,,X,X,,,,,,,,,0,"0,0",7,"OML, KBK, SAM, NOK, RVB, IFF, DDV",Oneday,WT
 HOOLE Daan,3,DEC,Decathlon CMA CGM Team,,X,,,,,,X,,X,X,X,,X,,,,,,0,"0,0",6,"KBK, RVB, IFF, DDV, RVV, PR",TT,PT
 BISSEGGER Stefan,3,DEC,Decathlon CMA CGM Team,X,X,,,,,,,X,X,,X,,X,,,,,,0,"0,0",6,"OML, KBK, E3, IFF, RVV, PR",TT,WT
 HONORÉ Mikkel Frølich,3,EFE,EF Education - EasyPost,X,X,,X,,,X,,,,,X,,,,,,,X,0,"0,0",6,"OML, KBK, STR, MSR, RVV, LBL",Oneday,PT
@@ -66,19 +66,19 @@ LAPEIRA Paul,4,DEC,Decathlon CMA CGM Team,,,,X,,,X,,,,,,,,,,X,X,X,0,"0,0",5,"STR
 ASGREEN Kasper,4,EFE,EF Education - EasyPost,X,X,,,,,X,,X,,,,,X,,,,,,0,"0,0",5,"OML, KBK, MSR, E3, PR",TT,PT
 LAURANCE Axel,4,INE,INEOS Grenadiers,,,,X,,,X,,,,,,,,,,X,X,X,0,"0,0",5,"STR, MSR, AGR, WA P, LBL",Hills,PT
 KRAGH ANDERSEN Søren,4,LIDL,Lidl - Trek,X,,,,,,X,,X,,X,,,X,,,,,,0,"0,0",5,"OML, MSR, E3, DDV, PR",TT,WT
-VAN POPPEL Danny,4,RBBH,Red Bull - BORA - hansgrohe,X,X,,,,,X,,,X,,,,,,,X,,,0,"0,0",5,"OML, KBK, MSR, IFF, AGR",Sprint,WT
+VAN POPPEL Danny,4,RBBH,Red Bull - BORA - hansgrohe,,X,,,,,X,,,X,,,,,,,X,,,0,"0,0",4,"KBK, MSR, IFF, AGR",Sprint,WT
 TRATNIK Jan,4,RBBH,Red Bull - BORA - hansgrohe,,,,,,,,,X,,X,X,,,,,X,,X,0,"0,0",5,"E3, DDV, RVV, AGR, LBL",TT,PT
 SCHMID Mauro,4,JAY,Team Jayco AlUla,,,,,,,X,,,,,X,,,,,X,X,X,0,"0,0",5,"MSR, RVV, AGR, WA P, LBL",Hills,WT
 JAKOBSEN Fabio,4,PIC,Team Picnic PostNL,,,X,,X,X,,X,,,,,X,,,,,,,0,"0,0",5,"SAM, NOK, BKC, RVB, SP",Sprint,PT
 ALAPHILIPPE Julian,4,TUD,Tudor Pro Cycling Team,,,,X,,,X,,,,,,,,,,X,X,X,0,"0,0",5,"STR, MSR, AGR, WA P, LBL",Oneday,WT
-GROENEWEGEN Dylan,4,UNI,Unibet Rose Rockets,,,X,,,X,,X,,,,,X,,X,,,,,0,"0,0",5,"SAM, BKC, RVB, SP, RVL",Sprint,WT
-ANIOŁKOWSKI Stanisław,3,COF,Cofidis,X,,X,,X,X,,X,,,,,,,,,,,,0,"0,0",5,"OML, SAM, NOK, BKC, RVB",Sprint,WT
+GROENEWEGEN Dylan,4,UNI,Unibet Rose Rockets,,X,X,,,X,,X,,,,,X,,X,,,,,0,"0,0",6,"KBK, SAM, BKC, RVB, SP, RVL",Sprint,WT
+ANIOŁKOWSKI Stanisław,3,COF,Cofidis,X,X,X,,X,X,,X,,,,,,,,,,,,0,"0,0",6,"OML, KBK, SAM, NOK, BKC, RVB",Sprint,WT
 LABROSSE Jordan,3,DEC,Decathlon CMA CGM Team,,,,X,,,X,,,,,,,,,,X,X,X,0,"0,0",5,"STR, MSR, AGR, WA P, LBL",Hills,PT
 VALGREN Michael,3,EFE,EF Education - EasyPost,,,,,,,,,X,X,X,X,,X,,,,,,0,"0,0",5,"E3, IFF, DDV, RVV, PR",Oneday,PT
 DE SCHUYTENEER Steffen,3,LOT,Lotto Intermarché,,X,X,,X,X,,,,,,,X,,,,,,,0,"0,0",5,"KBK, SAM, NOK, BKC, SP",Sprint,WT
 VAN DIJKE Mick,3,RBBH,Red Bull - BORA - hansgrohe,X,X,,,,,,,,,X,X,,X,,,,,,0,"0,0",5,"OML, KBK, DDV, RVV, PR",GC,CT
 VAN DIJKE Tim,3,RBBH,Red Bull - BORA - hansgrohe,X,X,,,,,X,,,,,X,,X,,,,,,0,"0,0",5,"OML, KBK, MSR, RVV, PR",TT,PT
-VAN DEN BROEK Frank,3,PIC,Team Picnic PostNL,X,,,,,,,,,,X,X,,,,,X,X,,0,"0,0",5,"OML, DDV, RVV, AGR, WA P",GC,PT
+VAN DEN BROEK Frank,3,PIC,Team Picnic PostNL,X,X,,,,,,,X,,X,X,,,,,X,X,,0,"0,0",7,"OML, KBK, E3, DDV, RVV, AGR, WA P",GC,PT
 NOVAK Domen,3,UAE,UAE Team Emirates - XRG,,,,X,,,X,,,,,,,,,,X,X,X,0,"0,0",5,"STR, MSR, AGR, WA P, LBL",GC,WT
 VENTURINI Clément,3,UNI,Unibet Rose Rockets,,,,,X,,,,X,,,,,,,X,X,X,,0,"0,0",5,"NOK, E3, BR P, AGR, WA P",Oneday,WT
 MERLIER Tim,8,SQS,Soudal - Quick Step,,,,,,,,X,,X,,,X,X,,,,,,0,"0,0",4,"RVB, IFF, SP, PR",Sprint,WT
@@ -91,13 +91,13 @@ JOHANNESSEN Tobias Halland,5,UNOX,Uno-X Mobility,,,,X,,,,,,,,,,,,,X,X,X,0,"0,0",
 VALTER Attila,4,BAH,Bahrain - Victorious,X,,,X,,,,,X,,,X,,,,,,,,0,"0,0",4,"OML, STR, E3, RVV",Climber,PT
 BILBAO Pello,4,BAH,Bahrain - Victorious,,,,X,,,,,,,,,,,,,X,X,X,0,"0,0",4,"STR, AGR, WA P, LBL",Climber,WT
 PARET-PEINTRE Aurélien,4,DEC,Decathlon CMA CGM Team,,,,,,,X,,,,,,,,,,X,X,X,0,"0,0",4,"MSR, AGR, WA P, LBL",GC,WT
-SKUJIŅŠ Toms,4,LIDL,Lidl - Trek,X,X,,,,,,,X,,,,,,,,X,,,0,"0,0",4,"OML, KBK, E3, AGR",Oneday,PT
+SKUJIŅŠ Toms,4,LIDL,Lidl - Trek,X,X,,,,,,,X,X,X,X,,,,,X,,,0,"0,0",7,"OML, KBK, E3, IFF, DDV, RVV, AGR",Oneday,PT
 MENTEN Milan,4,LOT,Lotto Intermarché,,,X,,X,,,,,,,,,,X,X,,,,0,"0,0",4,"SAM, NOK, RVL, BR P",Oneday,WT
 GARCÍA CORTINA Iván,4,MOV,Movistar Team,X,X,,,,,,,,X,,,,X,,,,,,0,"0,0",4,"OML, KBK, IFF, PR",Oneday,PT
 TULETT Ben,4,VLAB,Team Visma | Lease a Bike,,,,X,,,,,,,,,,,,,X,X,X,0,"0,0",4,"STR, AGR, WA P, LBL",GC,WT
 BARRÉ Louis,4,VLAB,Team Visma | Lease a Bike,,,,X,,,,,,,,,,,,,X,X,X,0,"0,0",4,"STR, AGR, WA P, LBL",Oneday,PT
 BUSATTO Francesco,3,ALP,Alpecin-Premier Tech,,,,X,,,,,,,,,,,,,X,X,X,0,"0,0",4,"STR, AGR, WA P, LBL",Oneday,WT
-ALLEGAERT Piet,3,COF,Cofidis,X,X,X,,,,,,,X,,,,,,,,,,0,"0,0",4,"OML, KBK, SAM, IFF",Oneday,PT
+ALLEGAERT Piet,3,COF,Cofidis,X,X,,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, KBK, IFF",Oneday,PT
 PEDERSEN Rasmus Søjberg,3,DEC,Decathlon CMA CGM Team,X,X,,,,,,X,X,,,,,,,,,,,0,"0,0",4,"OML, KBK, RVB, E3",Sprint,WT
 LOUVEL Matis,3,NSN,NSN Cycling Team,X,X,,,,,,,,X,,,,X,,,,,,0,"0,0",4,"OML, KBK, IFF, PR",Oneday,WT
 VAN MOER Brent,3,Q36.5,Pinarello Q36.5 Pro Cycling Team,X,X,,,,,,,,X,X,,,,,,,,,0,"0,0",4,"OML, KBK, IFF, DDV",Oneday,PT
@@ -115,7 +115,7 @@ HIRSCHI Marc,5,TUD,Tudor Pro Cycling Team,,,,,,,,,,,,,,,,,X,X,X,0,"0,0",3,"AGR, 
 TRENTIN Matteo,5,TUD,Tudor Pro Cycling Team,X,X,,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, KBK, IFF",Oneday,WT
 SCARONI Christian,5,AST,XDS Astana Team,,,,,,,,,,,,,,,,,X,X,X,0,"0,0",3,"AGR, WA P, LBL",Oneday,PT
 THIJSSEN Gerben,4,ALP,Alpecin-Premier Tech,,,X,,X,X,,,,,,,,,,,,,,0,"0,0",3,"SAM, NOK, BKC",Sprint,WT
-BAUHAUS Phil,4,BAH,Bahrain - Victorious,,X,X,,,,,,,X,,,,,,,,,,0,"0,0",3,"KBK, SAM, IFF",Sprint,WT
+BAUHAUS Phil,4,BAH,Bahrain - Victorious,,X,,,,,,,,X,,,,,,,,,,0,"0,0",2,"KBK, IFF",Sprint,WT
 ARANBURU Alex,4,COF,Cofidis,,,,,,,X,,,,,,,,,,X,X,X,0,"0,0",4,"MSR, AGR, WA P, LBL",Oneday,PT
 COQUARD Bryan,4,COF,Cofidis,,,,,,,X,,,,,,,,,X,X,,,0,"0,0",3,"MSR, BR P, AGR",Sprint,PT
 WIDAR Jarno,4,LOT,Lotto Intermarché,,,,X,,,,,,,,,,,,,,X,X,0,"0,0",3,"STR, WA P, LBL",Climber,WT
@@ -149,7 +149,7 @@ DE GENDT Aimé,3,Q36.5,Pinarello Q36.5 Pro Cycling Team,X,X,,,,,,,,X,,,,,,,,,,0,
 FRISON Frederik,3,Q36.5,Pinarello Q36.5 Pro Cycling Team,X,X,,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, KBK, IFF",Oneday,WT
 RACCAGNI NOVIERO Andrea,3,SQS,Soudal - Quick Step,,,,X,,,,,,,,,,,,,X,,X,0,"0,0",3,"STR, AGR, LBL",Hills,WT
 BARGUIL Warren,3,PIC,Team Picnic PostNL,,,,,,,,,,,,,,,,,X,X,X,0,"0,0",3,"AGR, WA P, LBL",Climber,WT
-DEGENKOLB John,3,PIC,Team Picnic PostNL,X,,,,,,,,,X,,,,X,,,,,,0,"0,0",3,"OML, IFF, PR",Oneday,PT
+DEGENKOLB John,3,PIC,Team Picnic PostNL,X,X,,,,,,,,X,,,,X,,,,,,0,"0,0",4,"OML, KBK, IFF, PR",Oneday,PT
 DUJARDIN Sandy,3,TOT,TotalEnergies,X,,X,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, SAM, IFF",Oneday,WT
 BRUNEL Alexys,3,TOT,TotalEnergies,X,X,,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, KBK, IFF",TT,WT
 HALLER Marco,3,TUD,Tudor Pro Cycling Team,X,X,,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, KBK, IFF",Oneday,PT
@@ -158,17 +158,17 @@ ULISSI Diego,3,AST,XDS Astana Team,,,,,,,,,,,,,,,,,X,X,X,0,"0,0",3,"AGR, WA P, L
 GEENS Jonas,2,ALP,Alpecin-Premier Tech,,X,X,,,,,,,X,,,,,,,,,,0,"0,0",3,"KBK, SAM, IFF",GC,PT
 BORGO Alessandro,2,BAH,Bahrain - Victorious,,X,X,,,,,,,X,,,,,,,,,,0,"0,0",3,"KBK, SAM, IFF",Sprint,PT
 GRADEK Kamil,2,BAH,Bahrain - Victorious,X,X,,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, KBK, IFF",TT,WT
-FAGÚNDEZ Eric Antonio,2,BUR,Burgos Burpellet BH,X,X,,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, KBK, IFF",Oneday,WT
+FAGÚNDEZ Eric Antonio,2,BUR,Burgos Burpellet BH,,,,,,,,,,X,,,,,,,,,,0,"0,0",1,IFF,Oneday,WT
 CAVIA Daniel,2,BUR,Burgos Burpellet BH,X,X,,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, KBK, IFF",GC,WT
 ALLENO Clément,2,BUR,Burgos Burpellet BH,X,X,,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, KBK, IFF",Hills,WT
-DE LA CALLE Hugo,2,BUR,Burgos Burpellet BH,X,X,,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, KBK, IFF",GC,PT
+DE LA CALLE Hugo,2,BUR,Burgos Burpellet BH,,,,,,,,,,X,,,,,,,,,,0,"0,0",1,IFF,GC,PT
 DE BUYST Jasper,2,LOT,Lotto Intermarché,,X,X,,,,,,,X,,,,,,,,,,0,"0,0",3,"KBK, SAM, IFF",Oneday,PT
 MORO Manlio,2,MOV,Movistar Team,X,X,,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, KBK, IFF",Oneday,WT
 BOIVIN Guillaume,2,NSN,NSN Cycling Team,X,X,,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, KBK, IFF",Oneday,WT
 MULLEN Ryan,2,NSN,NSN Cycling Team,X,X,,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, KBK, IFF",TT,PT
 MAŁECKI Kamil,2,Q36.5,Pinarello Q36.5 Pro Cycling Team,X,X,,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, KBK, IFF",GC,PT
 FLYNN Sean,2,PIC,Team Picnic PostNL,X,,X,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, SAM, IFF",GC,PT
-BIESTERBOS Frits,2,PIC,Team Picnic PostNL,,,X,,,,,,,X,,,,,,,X,,,0,"0,0",3,"SAM, IFF, AGR",TT,WT
+BIESTERBOS Frits,2,PIC,Team Picnic PostNL,,X,X,,,,,,,X,,,,,,,X,,,0,"0,0",4,"KBK, SAM, IFF, AGR",TT,WT
 LEROUX Samuel,2,TOT,TotalEnergies,X,X,X,,,,,,,,,,,,,,,,,0,"0,0",3,"OML, KBK, SAM",GC,PT
 DAUPHIN Florian,2,TOT,TotalEnergies,,X,X,,,,,,,X,,,,,,,,,,0,"0,0",3,"KBK, SAM, IFF",Sprint,PT
 KOLZE CHANGIZI Sebastian,2,TUD,Tudor Pro Cycling Team,,,,,,,,X,,X,X,,,,,,,,,0,"0,0",3,"RVB, IFF, DDV",Sprint,WT
@@ -203,11 +203,11 @@ HOBBS Noah,3,EFE,EF Education - EasyPost,X,X,,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, KB
 GERMANI Lorenzo,3,FDJ,Groupama - FDJ United,,,,X,,,X,,,,,,,,,,,,,0,"0,0",2,"STR, MSR",GC,CT
 BARTHE Cyril,3,FDJ,Groupama - FDJ United,X,,X,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, SAM",Hills,WT
 JACOBS Johan,3,FDJ,Groupama - FDJ United,X,X,,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, KBK",Oneday,WT
-SÖDERQVIST Jakob,3,LIDL,Lidl - Trek,X,,,,,,,,,,,,,X,,,,,,0,"0,0",2,"OML, PR",TT,WT
+SÖDERQVIST Jakob,3,LIDL,Lidl - Trek,,X,,,,,,,,,,,,X,,,,,,0,"0,0",2,"KBK, PR",TT,WT
 MOLLEMA Bauke,3,LIDL,Lidl - Trek,,,,X,,,,,,,,,,,,,X,,,0,"0,0",2,"STR, AGR",Climber,WT
 ZIMMERMANN Georg,3,LOT,Lotto Intermarché,,,,X,,,X,,,,,,,,,,,,,0,"0,0",2,"STR, MSR",Oneday,WT
 AERTS Toon,3,LOT,Lotto Intermarché,,,,,,,,,,,,X,,X,,,,,,0,"0,0",2,"RVV, PR",GC,WT
-BRAET Vito,3,LOT,Lotto Intermarché,,X,X,,,,,,,,,,,,,,,,,0,"0,0",2,"KBK, SAM",Oneday,PT
+BRAET Vito,3,LOT,Lotto Intermarché,X,X,X,,,,,,,,,,,,,,,,,0,"0,0",3,"OML, KBK, SAM",Oneday,PT
 PICKRELL Riley,3,MOD,Modern Adventure Pro Cycling,,X,X,,,,,,,,,,,,,,,,,0,"0,0",2,"KBK, SAM",Hills,PT
 LIEPIŅŠ Emīls,3,Q36.5,Pinarello Q36.5 Pro Cycling Team,,X,,,,,,,,X,,,,,,,,,,0,"0,0",2,"KBK, IFF",Sprint,WT
 ETXEBERRIA Haimar,3,RBBH,Red Bull - BORA - hansgrohe,,X,X,,,,,,,,,,,,,,,,,0,"0,0",2,"KBK, SAM",Oneday,WT
@@ -223,14 +223,14 @@ TOWNSEND Rory,3,UNI,Unibet Rose Rockets,,X,X,,,,,,,,,,,,,,,,,0,"0,0",2,"KBK, SAM
 SYRITSA Gleb,3,AST,XDS Astana Team,,X,,,,,,,,X,,,,,,,,,,0,"0,0",2,"KBK, IFF",Sprint,PT
 BAYER Tobias,2,ALP,Alpecin-Premier Tech,X,X,,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, KBK",Oneday,PT
 PRICE-PEJTERSEN Johan,2,ALP,Alpecin-Premier Tech,,X,X,,,,,,,,,,,,,,,,,0,"0,0",2,"KBK, SAM",TT,WT
-ÁLVAREZ Rodrigo,2,BUR,Burgos Burpellet BH,X,X,,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, KBK",Sprint,PT
+ÁLVAREZ Rodrigo,2,BUR,Burgos Burpellet BH,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Sprint,PT
 KMÍNEK Vojtěch,2,BUR,Burgos Burpellet BH,X,X,,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, KBK",Sprint,WT
-MACÍAS César,2,BUR,Burgos Burpellet BH,X,,,,,,,,,X,,,,,,,,,,0,"0,0",2,"OML, IFF",Sprint,WT
+MACÍAS César,2,BUR,Burgos Burpellet BH,X,X,,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, KBK, IFF",Sprint,WT
 MAAS Jan,2,COF,Cofidis,,X,X,,,,,,,,,,,,,,,,,0,"0,0",2,"KBK, SAM",GC,WT
 SIMMONS Colby,2,EFE,EF Education - EasyPost,X,X,,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, KBK",Sprint,WT
 FONTAINE Titouan,2,FDJ,Groupama - FDJ United,,X,X,,,,,,,,,,,,,,,,,0,"0,0",2,"KBK, SAM",TT,WT
 MILAN Matteo,2,FDJ,Groupama - FDJ United,,X,X,,,,,,,,,,,,,,,,,0,"0,0",2,"KBK, SAM",Sprint,WT
-SUNEKÆR NORSGAARD Mathias,2,LIDL,Lidl - Trek,,,,,,,,,X,,,,,X,,,,,,0,"0,0",2,"E3, PR",TT,WT
+SUNEKÆR NORSGAARD Mathias,2,LIDL,Lidl - Trek,,X,,,,,,,X,,,,,X,,,,,,0,"0,0",3,"KBK, E3, PR",TT,WT
 VAN SINTMAARTENSDIJK Roel,2,LOT,Lotto Intermarché,X,,X,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, SAM",GC,PT
 BOARDMAN Samuel,2,MOD,Modern Adventure Pro Cycling,,X,X,,,,,,,,,,,,,,,,,0,"0,0",2,"KBK, SAM",TT,WT
 CHRISTIAN Sean,2,MOD,Modern Adventure Pro Cycling,,X,X,,,,,,,,,,,,,,,,,0,"0,0",2,"KBK, SAM",Sprint,PT
@@ -245,11 +245,11 @@ DE POOTER Dries,2,JAY,Team Jayco AlUla,X,X,,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, KBK"
 O'BRIEN Kelland,2,JAY,Team Jayco AlUla,X,X,,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, KBK",TT,PT
 RENARD-HAQUIN Henri-François,2,PIC,Team Picnic PostNL,X,,X,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, SAM",Hills,PT
 ROOSEN Timo,2,PIC,Team Picnic PostNL,X,,X,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, SAM",Oneday,WT
-VAN DEN BERG Julius,2,PIC,Team Picnic PostNL,X,,,,,,,,,X,,,,,,,,,,0,"0,0",2,"OML, IFF",Sprint,WT
-MATTIO Pietro,2,VLAB,Team Visma | Lease a Bike,,X,X,,,,,,,,,,,,,,,,,0,"0,0",2,"KBK, SAM",Hills,WT
+VAN DEN BERG Julius,2,PIC,Team Picnic PostNL,X,,X,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, SAM, IFF",Sprint,WT
+MATTIO Pietro,2,VLAB,Team Visma | Lease a Bike,X,X,X,,,,,,,,,,,,,,,,,0,"0,0",3,"OML, KBK, SAM",Hills,WT
 VADIC Baptiste,2,TOT,TotalEnergies,X,,X,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, SAM",TT,PT
 GACHIGNARD Thomas,2,TOT,TotalEnergies,X,,,,,,,,,X,,,,,,,,,,0,"0,0",2,"OML, IFF",GC,WT
-BONNET Thomas,2,TOT,TotalEnergies,,X,,,,,,,,X,,,,,,,,,,0,"0,0",2,"KBK, IFF",GC,WT
+BONNET Thomas,2,TOT,TotalEnergies,X,X,,,,,,,,X,,,,,,,,,,0,"0,0",3,"OML, KBK, IFF",GC,WT
 KELEMEN Petr,2,TUD,Tudor Pro Cycling Team,X,,,,,,,,,X,,,,,,,,,,0,"0,0",2,"OML, IFF",TT,WT
 FELDMANN Karsten Larsen,2,UNI,Unibet Rose Rockets,X,,X,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, SAM",Hills,WT
 DE VRIES Hartthijs,2,UNI,Unibet Rose Rockets,,X,,,,,,,,X,,,,,,,,,,0,"0,0",2,"KBK, IFF",Sprint,WT
@@ -260,7 +260,7 @@ MARTINEZ Lenny,5,BAH,Bahrain - Victorious,,,,,,,,,,,,,,,,,,X,,0,"0,0",1,WA P,Cli
 SHEFFIELD Magnus,5,INE,INEOS Grenadiers,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,TT,WT
 PELLIZZARI Giulio,5,RBBH,Red Bull - BORA - hansgrohe,,,,X,,,,,,,,,,,,,,,,0,"0,0",1,STR,Climber,PT
 CARUSO Damiano,4,BAH,Bahrain - Victorious,,,,,,,X,,,,,,,,,,,,,0,"0,0",1,MSR,GC,WT
-ANDRESEN Tobias Lund,4,DEC,Decathlon CMA CGM Team,,,,,,,,,,,X,,,,,,,,,0,"0,0",1,DDV,Sprint,PT
+ANDRESEN Tobias Lund,4,DEC,Decathlon CMA CGM Team,X,X,,,,,,,,,X,,,,,,,,,0,"0,0",3,"OML, KBK, DDV",Sprint,PT
 BOL Cees,4,DEC,Decathlon CMA CGM Team,,X,,,,,,,,,,,,,,,,,,0,"0,0",1,KBK,Sprint,PT
 BERNAL Egan,4,INE,INEOS Grenadiers,,,,X,,,,,,,,,,,,,,,,0,"0,0",1,STR,GC,WT
 WATSON Samuel,4,INE,INEOS Grenadiers,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,Hills,PT
@@ -269,15 +269,15 @@ KWIATKOWSKI Michał,4,INE,INEOS Grenadiers,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,One
 ARENSMAN Thymen,4,INE,INEOS Grenadiers,,,,X,,,,,,,,,,,,,,,,0,"0,0",1,STR,GC,PT
 ROMEO Iván,4,MOV,Movistar Team,,,,,,,X,,,,,,,,,,,,,0,"0,0",1,MSR,TT,WT
 ACKERMANN Pascal,4,JAY,Team Jayco AlUla,,X,,,,,,,,,,,,,,,,,,0,"0,0",1,KBK,Sprint,WT
-MOLANO Juan Sebastián,4,UAE,UAE Team Emirates - XRG,,X,,,,,,,,,,,,,,,,,,0,"0,0",1,KBK,Sprint,PT
-RIESEBEEK Oscar,3,ALP,Alpecin-Premier Tech,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,Oneday,PT
+MOLANO Juan Sebastián,4,UAE,UAE Team Emirates - XRG,X,X,,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, KBK",Sprint,PT
+RIESEBEEK Oscar,3,ALP,Alpecin-Premier Tech,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,PT
 DEHAIRS Simon,3,ALP,Alpecin-Premier Tech,,,X,,,,,,,,,,,,,,,,,0,"0,0",1,SAM,Sprint,WT
 MARCELLUSI Martin,3,BAR,Bardiani CSF 7 Saber,,,,X,,,,,,,,,,,,,,,,0,"0,0",1,STR,Hills,PT
 THOMAS Benjamin,3,COF,Cofidis,,,,,,,X,,,,,,,,,,,,,0,"0,0",1,MSR,TT,PT
 PRODHOMME Nicolas,3,DEC,Decathlon CMA CGM Team,,,,X,,,,,,,,,,,,,,,,0,"0,0",1,STR,GC,PT
 DEWULF Stan,3,DEC,Decathlon CMA CGM Team,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,Oneday,WT
 RUSSO Clément,3,FDJ,Groupama - FDJ United,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,Oneday,PT
-THEUNS Edward,3,LIDL,Lidl - Trek,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,Oneday,WT
+THEUNS Edward,3,LIDL,Lidl - Trek,X,X,,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, KBK",Oneday,WT
 WITHEN PHILIPSEN Albert,3,LIDL,Lidl - Trek,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,Oneday,WT
 RUTSCH Jonas,3,LOT,Lotto Intermarché,,,,,,,,,,X,,,,,,,,,,0,"0,0",1,IFF,Oneday,WT
 MILESI Lorenzo,3,MOV,Movistar Team,,,,,,,,,,X,,,,,,,,,,0,"0,0",1,IFF,TT,WT
@@ -291,7 +291,7 @@ AFFINI Edoardo,3,VLAB,Team Visma | Lease a Bike,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OM
 TESSON Jason,3,TOT,TotalEnergies,,,X,,,,,,,,,,,,,,,,,0,"0,0",1,SAM,Sprint,WT
 ZIJLAARD Maikel,3,TUD,Tudor Pro Cycling Team,,X,,,,,,,,,,,,,,,,,,0,"0,0",1,KBK,TT,PT
 BARONCINI Filippo,3,UAE,UAE Team Emirates - XRG,,,,,X,,,,,,,,,,,,,,,0,"0,0",1,NOK,Oneday,PT
-BJERG Mikkel,3,UAE,UAE Team Emirates - XRG,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,TT,PT
+BJERG Mikkel,3,UAE,UAE Team Emirates - XRG,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,TT,PT
 HOELGAARD Markus,3,UNOX,Uno-X Mobility,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,Oneday,PT
 FEDOROV Yevgeniy,3,AST,XDS Astana Team,,,,,,,,,,X,,,,,,,,,,0,"0,0",1,IFF,Oneday,WT
 ROMELE Alessandro,3,AST,XDS Astana Team,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,Hills,PT
@@ -299,17 +299,17 @@ BELMANS Lennert,2,ALP,Alpecin-Premier Tech,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,Spr
 BALLERSTEDT Maurice,2,ALP,Alpecin-Premier Tech,,,,,,,,,,X,,,,,,,,,,0,"0,0",1,IFF,Oneday,WT
 BRUTTOMESSO Alberto,2,BAH,Bahrain - Victorious,,,X,,,,,,,,,,,,,,,,,0,"0,0",1,SAM,Sprint,PT
 ERŽEN Žak,2,BAH,Bahrain - Victorious,,,X,,,,,,,,,,,,,,,,,0,"0,0",1,SAM,Sprint,WT
-MIHOLJEVIĆ Fran,2,BAH,Bahrain - Victorious,,X,,,,,,,,,,,,,,,,,,0,"0,0",1,KBK,TT,WT
-BURNETT Josh,2,BUR,Burgos Burpellet BH,,X,,,,,,,,,,,,,,,,,,0,"0,0",1,KBK,GC,PT
+MIHOLJEVIĆ Fran,2,BAH,Bahrain - Victorious,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,TT,WT
+BURNETT Josh,2,BUR,Burgos Burpellet BH,X,X,,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, KBK",GC,PT
 QUARTUCCI Lorenzo,2,BUR,Burgos Burpellet BH,,,,,,,,,,X,,,,,,,,,,0,"0,0",1,IFF,GC,WT
 KUDUS Merhawi,2,BUR,Burgos Burpellet BH,,,,,,,,,,X,,,,,,,,,,0,"0,0",1,IFF,GC,WT
 MOLENAAR Alex,2,CAJ,Caja Rural - Seguros RGA,,,,,,,,,,,,,,,,,,,X,0,"0,0",1,LBL,Climber,WT
 IZQUIERDO Clément,2,COF,Cofidis,,,,,,,X,,,,,,,,,,,,,0,"0,0",1,MSR,Hills,PT
-ROBEET Ludovic,2,COF,Cofidis,,X,,,,,,,,,,,,,,,,,,0,"0,0",1,KBK,Oneday,PT
+ROBEET Ludovic,2,COF,Cofidis,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,PT
 CHARRET Camille,2,COF,Cofidis,,,,,,,,,,X,,,,,,,,,,0,"0,0",1,IFF,TT,PT
 MÜHLBERGER Gregor,2,DEC,Decathlon CMA CGM Team,,,,X,,,,,,,,,,,,,,,,0,"0,0",1,STR,Climber,WT
 CHAMBERLAIN Oscar,2,DEC,Decathlon CMA CGM Team,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,TT,WT
-DE PESTEL Sander,2,DEC,Decathlon CMA CGM Team,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,Oneday,WT
+DE PESTEL Sander,2,DEC,Decathlon CMA CGM Team,X,X,,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, KBK",Oneday,WT
 ROLLAND Brieuc,2,FDJ,Groupama - FDJ United,,,,,,,,,,,,,,,,,,,X,0,"0,0",1,LBL,Climber,WT
 SWIFT Ben,2,INE,INEOS Grenadiers,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,Oneday,WT
 HEIDUK Kim,2,INE,INEOS Grenadiers,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,Hills,WT
@@ -338,21 +338,21 @@ VERMOOTE Jelle,2,TAR,Tarteletto - Isorex,,,X,,,,,,,,,,,,,,,,,0,"0,0",1,SAM,Sprin
 DEWEIRDT Siebe,2,FLB,Team Flanders - Baloise,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,Oneday,WT
 LANHOVE Milan,2,FLB,Team Flanders - Baloise,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,GC,WT
 VAN HEMELEN Vincent,2,FLB,Team Flanders - Baloise,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,TT,WT
-VANDENSTORME Dylan,2,FLB,Team Flanders - Baloise,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,Oneday,PT
+VANDENSTORME Dylan,2,FLB,Team Flanders - Baloise,X,,X,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, SAM",Oneday,PT
 VANHOOF Ward,2,FLB,Team Flanders - Baloise,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,Oneday,WT
 DEMAN Brem,2,FLB,Team Flanders - Baloise,,X,,,,,,,,,,,,,,,,,,0,"0,0",1,KBK,Oneday,WT
 GEERAERTS Ferre,2,FLB,Team Flanders - Baloise,,X,,,,,,,,,,,,,,,,,,0,"0,0",1,KBK,TT,WT
 HESTERS Jules,2,FLB,Team Flanders - Baloise,,X,,,,,,,,,,,,,,,,,,0,"0,0",1,KBK,Sprint,PT
-HUYSMANS Nolan,2,FLB,Team Flanders - Baloise,,X,,,,,,,,,,,,,,,,,,0,"0,0",1,KBK,Sprint,PT
-TORNEY Artuur,2,FLB,Team Flanders - Baloise,,X,,,,,,,,,,,,,,,,,,0,"0,0",1,KBK,Sprint,WT
+HUYSMANS Nolan,2,FLB,Team Flanders - Baloise,,X,X,,,,,,,,,,,,,,,,,0,"0,0",2,"KBK, SAM",Sprint,PT
+TORNEY Artuur,2,FLB,Team Flanders - Baloise,,X,X,,,,,,,,,,,,,,,,,0,"0,0",2,"KBK, SAM",Sprint,WT
 VAN HAUTEGEM Leander,2,FLB,Team Flanders - Baloise,,X,,,,,,,,,,,,,,,,,,0,"0,0",1,KBK,Sprint,WT
 VERCOUILLIE Victor,2,FLB,Team Flanders - Baloise,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,TT,WT
 DONALDSON Robert,2,JAY,Team Jayco AlUla,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,Sprint,WT
 HATHERLY Alan,2,JAY,Team Jayco AlUla,,,,X,,,,,,,,,,,,,,,,0,"0,0",1,STR,TT,WT
-CORKERY Dillon,2,PIC,Team Picnic PostNL,,,X,,,,,,,,,,,,,,,,,0,"0,0",1,SAM,Sprint,WT
-DE JONG Timo,2,PIC,Team Picnic PostNL,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,Sprint,WT
+CORKERY Dillon,2,PIC,Team Picnic PostNL,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Sprint,WT
+DE JONG Timo,2,PIC,Team Picnic PostNL,X,X,,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, KBK",Sprint,WT
 GAFFURI Mattia,2,PIC,Team Picnic PostNL,,,,X,,,,,,,,,,,,,,,,0,"0,0",1,STR,GC,PT
-MÄRKL Niklas,2,PIC,Team Picnic PostNL,,,,,,,,,,X,,,,,,,,,,0,"0,0",1,IFF,Sprint,WT
+MÄRKL Niklas,2,PIC,Team Picnic PostNL,,X,,,,,,,,X,,,,,,,,,,0,"0,0",2,"KBK, IFF",Sprint,WT
 BELLETTA Dario Igor,2,POL,Team Polti VisitMalta,,,,,,,X,,,,,,,,,,,,,0,"0,0",1,MSR,Hills,PT
 VAN BELLE Loe,2,VLAB,Team Visma | Lease a Bike,,,X,,,,,,,,,,,,,,,,,0,"0,0",1,SAM,TT,WT
 MARCEROU Nicola,2,TOT,TotalEnergies,,,X,,,,,,,,,,,,,,,,,0,"0,0",1,SAM,Hills,WT
@@ -411,7 +411,7 @@ HARPER Chris,4,Q36.5,Pinarello Q36.5 Pro Cycling Team,,,,,,,,,,,,,,,,,,,,0,"0,0"
 DUNBAR Eddie,4,Q36.5,Pinarello Q36.5 Pro Cycling Team,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,WT
 BENNETT Sam,4,Q36.5,Pinarello Q36.5 Pro Cycling Team,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Sprint,WT
 VLASOV Aleksandr,4,RBBH,Red Bull - BORA - hansgrohe,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Climber,WT
-REX Laurenz,4,SQS,Soudal - Quick Step,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,WT
+REX Laurenz,4,SQS,Soudal - Quick Step,,,,,,,,,,,,,,X,,,,,,0,"0,0",1,PR,Oneday,WT
 LANDA Mikel,4,SQS,Soudal - Quick Step,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Climber,PT
 SCHACHMANN Maximilian,4,SQS,Soudal - Quick Step,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,PT
 DAINESE Alberto,4,SQS,Soudal - Quick Step,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Sprint,WT
@@ -477,7 +477,7 @@ VERONA Carlos,3,LIDL,Lidl - Trek,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,WT
 KÄMNA Lennard,3,LIDL,Lidl - Trek,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Climber,WT
 KONRAD Patrick,3,LIDL,Lidl - Trek,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Climber,WT
 CONSONNI Simone,3,LIDL,Lidl - Trek,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,PT
-WALSCHEID Max,3,LIDL,Lidl - Trek,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Sprint,PT
+WALSCHEID Max,3,LIDL,Lidl - Trek,,X,,,,,,,,,,,,,,,,,,0,"0,0",1,KBK,Sprint,PT
 ROTA Lorenzo,3,LOT,Lotto Intermarché,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,WT
 TAMINIAUX Lionel,3,LOT,Lotto Intermarché,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,PT
 VAN DER HOORN Taco,3,LOT,Lotto Intermarché,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,WT
@@ -535,7 +535,7 @@ ARRIETA Igor,3,UAE,UAE Team Emirates - XRG,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Climber
 OLIVEIRA Ivo,3,UAE,UAE Team Emirates - XRG,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,TT,WT
 VERMAERKE Kevin,3,UAE,UAE Team Emirates - XRG,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,PT
 LAENGEN Vegard Stake,3,UAE,UAE Team Emirates - XRG,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,WT
-POELS Wout,3,UNI,Unibet Rose Rockets,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,WT
+POELS Wout,3,UNI,Unibet Rose Rockets,,,,X,,,,,,,,,,,,,,,,0,"0,0",1,STR,GC,WT
 EIKING Odd Christian,3,UNI,Unibet Rose Rockets,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,WT
 LOOCKX Lander,3,UNI,Unibet Rose Rockets,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Hills,WT
 KULSET Johannes,3,UNOX,Uno-X Mobility,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,WT
@@ -586,10 +586,10 @@ TAROZZI Manuele,2,BAR,Bardiani CSF 7 Saber,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,PT
 TURCONI Matteo,2,BAR,Bardiani CSF 7 Saber,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,PT
 DÍAZ José Manuel,2,BUR,Burgos Burpellet BH,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,PT
 CHUMIL Sergio Geovani,2,BUR,Burgos Burpellet BH,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Climber,WT
-MAYER Alexandre,2,BUR,Burgos Burpellet BH,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,TT,CT
+MAYER Alexandre,2,BUR,Burgos Burpellet BH,X,X,,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, KBK",TT,CT
 SAINBAYAR Jambaljamts,2,BUR,Burgos Burpellet BH,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,WT
 APARICIO Mario,2,BUR,Burgos Burpellet BH,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,PT
-BOUGLAS Georgios,2,BUR,Burgos Burpellet BH,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Sprint,PT
+BOUGLAS Georgios,2,BUR,Burgos Burpellet BH,X,X,,,,,,,,,,,,,,,,,,0,"0,0",2,"OML, KBK",Sprint,PT
 Fajardo Adrián,2,BUR,Burgos Burpellet BH,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,WT
 FAURA José Luis,2,BUR,Burgos Burpellet BH,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,WT
 FERNÁNDEZ Sinuhé,2,BUR,Burgos Burpellet BH,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,WT
@@ -613,7 +613,7 @@ IBÁÑEZ Javier,2,CAJ,Caja Rural - Seguros RGA,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Cli
 Larronde Ellande,2,CAJ,Caja Rural - Seguros RGA,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Climber,WT
 LÓPEZ Joseba,2,CAJ,Caja Rural - Seguros RGA,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Climber,WT
 Lospitao Pablo,2,CAJ,Caja Rural - Seguros RGA,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Climber,PT
-OTRUBA Jakub,2,CAJ,Caja Rural - Seguros RGA,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Climber,WT
+OTRUBA Jakub,2,CAJ,Caja Rural - Seguros RGA,,,,,,,,,,,,,,,,,X,X,X,0,"0,0",3,"AGR, WA P, LBL",Climber,WT
 PEÑUELA Francisco Joel,2,CAJ,Caja Rural - Seguros RGA,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Climber,PT
 SORARRAIN Gorka,2,CAJ,Caja Rural - Seguros RGA,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Climber,WT
 VILLAR Iker,2,CAJ,Caja Rural - Seguros RGA,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Climber,WT
@@ -772,7 +772,7 @@ WANDAHL Frederik,2,RBBH,Red Bull - BORA - hansgrohe,,,,,,,,,,,,,,,,,,,,0,"0,0",0
 BONNEU Kamiel,2,NIP,Solution Tech NIPPO Rali,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,WT
 ARASHIRO Yukiya,2,NIP,Solution Tech NIPPO Rali,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,PT
 ARCHIBOLD Franklin,2,NIP,Solution Tech NIPPO Rali,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,TT,PT
-BALMER Alexandre,2,NIP,Solution Tech NIPPO Rali,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,WT
+BALMER Alexandre,2,NIP,Solution Tech NIPPO Rali,,,,X,,,,,,,,,,,,,,,,0,"0,0",1,STR,Oneday,WT
 CONTI Valerio,2,NIP,Solution Tech NIPPO Rali,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,WT
 ĐURIĆ Đorđe,2,NIP,Solution Tech NIPPO Rali,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Sprint,WT
 FABBRO Matteo,2,NIP,Solution Tech NIPPO Rali,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,PT
@@ -790,7 +790,7 @@ UMBA Santiago,2,NIP,Solution Tech NIPPO Rali,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,PT
 VERRANDO Luca,2,NIP,Solution Tech NIPPO Rali,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,WT
 VIVIANI Attilio,2,NIP,Solution Tech NIPPO Rali,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Sprint,WT
 BASTIAENS Ayco,2,SQS,Soudal - Quick Step,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,PT
-REINDERINK Pepijn,2,SQS,Soudal - Quick Step,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Hills,WT
+REINDERINK Pepijn,2,SQS,Soudal - Quick Step,X,,,,,,,,,,,,,,,,,,,0,"0,0",1,OML,Hills,WT
 VERVAEKE Louis,2,SQS,Soudal - Quick Step,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,PT
 VERVENNE Jonathan,2,SQS,Soudal - Quick Step,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,TT,WT
 BAUWENS Siebe,2,TAR,Tarteletto - Isorex,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,,PT
@@ -803,10 +803,10 @@ TEUGELS Lennert,2,TAR,Tarteletto - Isorex,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Hills,WT
 VANHEEL Elias,2,TAR,Tarteletto - Isorex,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,,PT
 MARIS Elias,2,FLB,Team Flanders - Baloise,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Hills,WT
 DENS Tuur,2,FLB,Team Flanders - Baloise,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,WT
-Thonnon Senne,2,FLB,Team Flanders - Baloise,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,,PT
-Van den Haute Milan,2,FLB,Team Flanders - Baloise,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,,WT
+Thonnon Senne,2,FLB,Team Flanders - Baloise,,,X,,,,,,,,,,,,,,,,,0,"0,0",1,SAM,,PT
+Van den Haute Milan,2,FLB,Team Flanders - Baloise,,,X,,,,,,,,,,,,,,,,,0,"0,0",1,SAM,,WT
 VANDENABEELE Henri,2,FLB,Team Flanders - Baloise,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,WT
-VANDENBRANDEN Noah,2,FLB,Team Flanders - Baloise,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,TT,PT
+VANDENBRANDEN Noah,2,FLB,Team Flanders - Baloise,,,X,,,,,,,,,,,,,,,,,0,"0,0",1,SAM,TT,PT
 DE PRETTO Davide,2,JAY,Team Jayco AlUla,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Hills,PT
 GAMPER Patrick,2,JAY,Team Jayco AlUla,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,WT
 HELLEMOSE Asbjørn,2,JAY,Team Jayco AlUla,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,PT
@@ -843,7 +843,7 @@ DINHAM Matthew,2,PIC,Team Picnic PostNL,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,WT
 FAURE PROST Alexy,2,PIC,Team Picnic PostNL,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,PT
 KNOX James,2,PIC,Team Picnic PostNL,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,WT
 LEEMREIZE Gijs,2,PIC,Team Picnic PostNL,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Climber,WT
-NABERMAN Tim,2,PIC,Team Picnic PostNL,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,PT
+NABERMAN Tim,2,PIC,Team Picnic PostNL,,X,,,,,,,,,,,,,,,,,,0,"0,0",1,KBK,GC,PT
 PEACE Oliver,2,PIC,Team Picnic PostNL,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Hills,WT
 WELTEN Bram,2,PIC,Team Picnic PostNL,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,WT
 PEÑALVER Manuel,2,POL,Team Polti VisitMalta,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Sprint,PT
@@ -896,7 +896,7 @@ SUTER Joel,2,TUD,Tudor Pro Cycling Team,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,TT,WT
 WEISS Fabian,2,TUD,Tudor Pro Cycling Team,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,TT,PT
 WILKSCH Hannes,2,TUD,Tudor Pro Cycling Team,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,WT
 WIRTGEN Luc,2,TUD,Tudor Pro Cycling Team,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Hills,PT
-JOHANSEN Julius,2,UAE,UAE Team Emirates - XRG,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,TT,WT
+JOHANSEN Julius,2,UAE,UAE Team Emirates - XRG,X,X,,,,,,,X,X,X,X,,X,,,,,,0,"0,0",7,"OML, KBK, E3, IFF, DDV, RVV, PR",TT,WT
 PERICAS Adrià,2,UAE,UAE Team Emirates - XRG,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,PT
 TORRES Pablo,2,UAE,UAE Team Emirates - XRG,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,PT
 MAIRE Adrien,2,UNI,Unibet Rose Rockets,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Climber,WT
@@ -925,5 +925,5 @@ KAJAMINI Florian Samuel,2,AST,XDS Astana Team,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Hill
 KUZMIN Anton,2,AST,XDS Astana Team,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,GC,WT
 SCHRETTL Marco,2,AST,XDS Astana Team,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,Oneday,PT
 SU Haoyu,2,AST,XDS Astana Team,,,,,,,,,,,,,,,,,,,,0,"0,0",0,,TT,WT
-,,,,173,161,87,59,26,16,60,21,42,119,57,62,11,58,5,11,63,54,58,,,,#N/A,,
-25-2-2026,,,,28-2-2026,1-3-2026,3-3-2026,7-3-2026,18-3-2026,20-3-2026,21-3-2026,26-3-2026,27-3-2026,29-3-2026,1-4-2026,5-4-2026,8-4-2026,12-4-2026,15-4-2026,17-4-2026,19-4-2026,22-4-2026,26-4-2026,,,,,RANKINGS,
+,,,,174,173,91,60,26,16,59,21,43,121,58,63,11,59,5,11,63,54,58,,,,#N/A,,
+26-2-2026,,,,28-2-2026,1-3-2026,3-3-2026,7-3-2026,18-3-2026,20-3-2026,21-3-2026,26-3-2026,27-3-2026,29-3-2026,1-4-2026,5-4-2026,8-4-2026,12-4-2026,15-4-2026,17-4-2026,19-4-2026,22-4-2026,26-4-2026,,,,,RANKINGS,

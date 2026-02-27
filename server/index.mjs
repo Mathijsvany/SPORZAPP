@@ -22,6 +22,9 @@ app.post('/api/update', async (req, res) => {
         await execPromise('node fetch_csv.mjs', { cwd: __dirname });
         await execPromise('node fetch_historical.mjs', { cwd: __dirname });
 
+        console.log("Fetching Live Startlists from PCS...");
+        await execPromise('node fetch_startlists.mjs', { cwd: __dirname });
+
         // Run the processing script
         console.log("Processing data...");
         await execPromise('node process_data.mjs', { cwd: __dirname });
